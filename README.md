@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="NARKK — Modular Storage Storefront" />
+</div>
+
 # 🪵 NARKK — Modular Furniture & Architectural Pegboard Shopify Storefront
 
 <div align="center">
