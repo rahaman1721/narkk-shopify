@@ -1,6 +1,10 @@
 node_modules/
+.env
+.env.*
 .DS_Store
 Thumbs.db
 *.log
+*.map
+tmp_check_*
 .idea/
 .vscode/
