@@ -271,8 +271,7 @@ shopify theme push --theme="NARKK Production v2.0"
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#ShopifyDeveloper #ShopifyLiquid #Ecommerce #FrontendDeveloper #CRO #DubaiJobs #UAEJobs #SingaporeJobs #ChennaiJobs #MaduraiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: ShopifyDeveloper, ShopifyLiquid, Ecommerce, FrontendDeveloper, CRO, DubaiJobs, UAEJobs, SingaporeJobs, ChennaiJobs, MaduraiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
