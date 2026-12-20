@@ -244,16 +244,36 @@ shopify theme push --theme="NARKK Production v2.0"
 ---
 ---
 
-## 👨‍💻 Author
+---
 
-**Obaidhur Rahaman**  
-Full Stack Developer & Lead UI/UX Designer  
+## 👨‍💻 Author, Engineering Scope & Hiring Availability
 
-- 🌐 **Portfolio**: [https://rahaman1721.framer.website](https://rahaman1721.framer.website)  
-- 🐙 **GitHub**: [@rahaman1721](https://github.com/rahaman1721)  
-- 💼 **LinkedIn**: [linkedin.com/in/obaidhur-rahaman-1721z](https://www.linkedin.com/in/obaidhur-rahaman-1721z)  
-- 📧 **Email**: [rahaman171920@gmail.com](mailto:rahaman171920@gmail.com)  
+**Obaidhur Rahaman** — **Shopify OS 2.0 & Liquid E-Commerce Developer (Liquid · HTML5 · CSS3 · CRO)**  
+**Education:** B.E. ECE (Anna University Regional Campus Madurai) · Diploma CSE · Webflow & UI/UX Certified  
+**Languages:** Tamil · English · Hindi  
+
+- **Project Verified Impact (`narkk-shopify`):** Engineered custom Shopify OS 2.0 sections, interactive Tulai pegboard video showcases, variant selectors, drawer cart, and search/collection filtering for live D2C brand narkk.com.
+- **Immediate Availability (`0` Days Notice):** Actively seeking full-time, hybrid, on-site, or remote roles:
+  - **Priority 1 (India):** **Chennai · Madurai · Coimbatore · Tamil Nadu · Bengaluru**
+  - **Priority 2 (APAC):** **Singapore** *(Open to relocation / remote)*
+  - **Priority 3 (GCC):** **Dubai (UAE) · Abu Dhabi · Saudi Arabia (Riyadh / Jeddah / KSA)**
 
 <div align="center">
-  <sub>Designed & Developed with precision by Obaidhur Rahaman © 2026</sub>
+
+[![Immediate Joiner](https://img.shields.io/badge/Notice_Period-Immediate_Joiner_(0_Days)-10B981?style=for-the-badge&logo=checkmarx&logoColor=white)](mailto:rahaman171920@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rahaman1721.framer.website-6366F1?style=for-the-badge&logo=framer&logoColor=white)](https://rahaman1721.framer.website)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-obaidhur--rahaman--1721z-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/obaidhur-rahaman-1721z)
+[![Email](https://img.shields.io/badge/Email-rahaman171920@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahaman171920@gmail.com)
+
+<br/>
+
+[![GitHub Profile](https://img.shields.io/badge/Explore_All_Repositories-github.com%2Frahaman1721-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rahaman1721)
+
+</div>
+
+### 🔍 ATS Search Tags & Hiring Hashtags
+#ShopifyDeveloper #ShopifyLiquid #Ecommerce #FrontendDeveloper #CRO #DubaiJobs #UAEJobs #SingaporeJobs #ChennaiJobs #MaduraiJobs #SaudiArabiaJobs #ImmediateJoiner
+
+<div align="center">
+  <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
 </div>
