@@ -1,17 +1,18 @@
 # Architecture Overview — narkk-shopify
 
 > **Project:** 🪵 NARKK — Modular Furniture & Architectural Pegboard Shopify Storefront  
-> **Classification:** Full-Stack Web / Enterprise Application Repository  
-> **Last Verified:** 2026-12-21
+> **Maintainer:** Obaidhur Rahaman A  
+> **Classification:** Shopify OS 2.0 / E-Commerce Storefront Theme  
+> **Last Verified:** 2026-12-25
 
 ## 1. System Structure
-- **Repository Footprints:** `598` tracked files across top-level directories:
-- `.github/`
-- `assets/`
-- `docs/`
-- `theme/`
-- **Detected Stack & Libraries:** Static HTML/CSS/SVG & Markdown documentation assets
-- **Automation & CI:** Planned repository hygiene validation workflow
+- **Repository Footprints:** Organized across top-level directories:
+- `.github/` (`workflows/hygiene.yml`)
+- `assets/` (Animated banner SVG)
+- `docs/` & `documentation/`
+- `theme/` (Shopify OS 2.0 Liquid sections, templates, snippets & assets)
+- **Detected Stack & Libraries:** Shopify OS 2.0 Liquid · HTML5 · CSS3 · JavaScript ES6+
+- **Automation & CI:** Active repository hygiene validation workflow (`.github/workflows/hygiene.yml`)
 
 ## 2. Logical Data & Control Flow
 
